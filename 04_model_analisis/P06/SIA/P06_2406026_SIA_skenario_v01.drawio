@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="UC07" name="UC07 Lihat Kalender Akademik">
-        <mxGraphModel dx="1818" dy="924" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="760" pageHeight="710" math="0" shadow="0">
+        <mxGraphModel dx="700" dy="1103" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="760" pageHeight="710" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -71,7 +71,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="UC08" name="UC08 Input Nilai Mata Kuliah">
-        <mxGraphModel dx="1818" dy="924" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="760" pageHeight="1029" math="0" shadow="0">
+        <mxGraphModel dx="1331" dy="1121" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="760" pageHeight="1029" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -183,7 +183,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="UC09" name="UC09 Lihat KHS">
-        <mxGraphModel dx="1636" dy="832" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="760" pageHeight="695" math="0" shadow="0">
+        <mxGraphModel dx="1071" dy="903" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="760" pageHeight="695" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -254,7 +254,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="UC10" name="UC10 Kelola Data Mahasiswa">
-        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="760" pageHeight="919" math="0" shadow="0">
+        <mxGraphModel dx="1398" dy="1178" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="760" pageHeight="919" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -345,7 +345,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="UC11" name="UC11 Tambah Data Mahasiswa">
-        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="760" pageHeight="748" math="0" shadow="0">
+        <mxGraphModel dx="1196" dy="1007" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="760" pageHeight="748" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -424,7 +424,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="UC12" name="UC12 Ubah Data Mahasiswa">
-        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="760" pageHeight="748" math="0" shadow="0">
+        <mxGraphModel dx="917" dy="772" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="760" pageHeight="748" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -503,7 +503,7 @@
         </mxGraphModel>
     </diagram>
     <diagram id="UC13" name="UC13 Hapus Data Mahasiswa">
-        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="760" pageHeight="649" math="0" shadow="0">
+        <mxGraphModel dx="1019" dy="858" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="760" pageHeight="649" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>

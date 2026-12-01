@@ -1,0 +1,15 @@
+No	|                                                                   Kesimpulan
+-----------------------------------------------------------------------------------------------------------------------------------------
+1	| Pertemuan 7 berfokus pada penggambaran sequence diagram berdasarkan tabel skenario SIA-UC08 Input Nilai Mata Kuliah dan SIA-UC09 Lihat KHS dari Pertemuan 5 serta activity diagram Pertemuan 6 sebagai acuan alur proses.
+2	| Sequence diagram dibuat secara terpisah menjadi dua diagram, yaitu SIA-UC08 Input Nilai Mata Kuliah dan SIA-UC09 Lihat KHS.
+3	| Diagram SIA-UC08 menggunakan aktor Dosen, Admin Akademik, dan Mahasiswa, serta objek :Sistem Hasil Studi dan :Nilai Mata Kuliah sebagai peserta interaksi.
+4	| Alur utama SIA-UC08 mengikuti skenario dari Dosen membuka fungsi Input Nilai Mata Kuliah, Sistem memeriksa status dosen sebagai pengampu, menampilkan daftar mata kuliah, hingga Dosen mengisi dan menyimpan nilai mahasiswa.
+5	| Pemeriksaan status dosen sebagai pengampu mata kuliah digambarkan menggunakan fragmen alt dengan kondisi [Dosen merupakan pengampu mata kuliah] dan [Dosen bukan pengampu mata kuliah].
+6	| Pemeriksaan rentang nilai digambarkan menggunakan fragmen alt dengan kondisi [Nilai berada dalam rentang yang sah] dan [Nilai di luar rentang yang sah]. Penyimpanan nilai dilakukan melalui pemanggilan metode inputNilai() dengan status awal belum dipublikasikan.
+7	| Setelah nilai berhasil disimpan, alur dilanjutkan dengan proses Admin Akademik memeriksa dan menyetujui nilai. Sistem kemudian memanggil metode publikasikan() pada objek :Nilai Mata Kuliah dan mengirimkan pemberitahuan hasil studi kepada Mahasiswa.
+8	| Diagram SIA-UC09 menggunakan aktor Mahasiswa serta objek :Sistem Hasil Studi dan :Nilai Mata Kuliah. Alur dimulai dari Mahasiswa membuka fungsi Lihat KHS hingga memilih semester yang ingin dilihat.
+9	| Pengambilan data semester dan nilai dilakukan melalui interaksi antara :Sistem Hasil Studi dan :Nilai Mata Kuliah. Sistem kemudian menampilkan KHS yang berisi daftar mata kuliah, nilai, dan IPS apabila nilai telah dipublikasikan.
+10	| Kondisi alternatif SIA-UC09 digambarkan menggunakan fragmen alt, yaitu [Semester memiliki nilai yang sudah dipublikasikan] dan [Tidak ada nilai yang dipublikasikan pada semester terpilih]. Jika nilai belum dipublikasikan, Sistem menampilkan pesan bahwa nilai belum tersedia.
+11  | Setiap diagram menggunakan lifeline untuk menunjukkan keberadaan peserta, activation bar untuk menunjukkan aktivitas objek, pesan sinkron untuk komunikasi antarpeserta, pesan balasan dengan garis putus-putus, serta self-message apabila terdapat proses internal objek.
+12  | Pemeriksaan akhir meliputi checklist C.4, yaitu kesesuaian aktor dengan skenario, ketepatan nama objek berdasarkan kelas kandidat, urutan pesan, penggunaan metode yang tersedia, kelengkapan guard pada fragmen alt, serta ketepatan simbol dan activation bar.
+13  | Penyimpanan berkas dilakukan pada folder 04_model_analisis/P07/SIA, dengan nama berkas sequence diagram SIA-UC08 dan SIA-UC09 sesuai ketentuan penamaan, kemudian masing-masing diagram diekspor ke format PNG dan dicatat dalam logbook.
