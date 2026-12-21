@@ -1,0 +1,180 @@
+<mxfile host="65bd71144e">
+    <diagram id="sia-class" name="Class Diagram SIA">
+        <mxGraphModel dx="3148" dy="717" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="860" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#222222;" value="P10 SIA Deployment Diagram" vertex="1">
+                    <mxGeometry height="30" width="290" x="410" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="subtitle" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;" value="Deployment diagram SIA dari komponen Pertemuan 9." vertex="1">
+                    <mxGeometry height="25" width="300" x="410" y="61" as="geometry"/>
+                </mxCell>
+                <mxCell id="reason" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=11;align=left;verticalAlign=top;spacing=10;" value="&lt;b&gt;Alasan Penempatan Artifact dan Node:&lt;/b&gt;&#xa;&#xa;1. Antarmuka Hasil Studi ditempatkan pada Perangkat Pengguna karena merupakan antarmuka yang digunakan mahasiswa atau dosen untuk mengakses hasil studi.&#xa;&#xa;2. Layanan Mahasiswa dan Layanan Nilai Mata Kuliah ditempatkan pada Server Aplikasi Akademik karena menyediakan layanan pengelolaan data akademik.&#xa;&#xa;3. Setiap artifact dimanifestasikan ke component yang sesuai dengan pembagian layanan pada Component Diagram P09." vertex="1">
+                    <mxGeometry height="190" width="570" x="-120" y="790" as="geometry"/>
+                </mxCell>
+                <mxCell id="validation" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=11;align=left;verticalAlign=top;spacing=10;" value="&lt;b&gt;Catatan Validasi Cakupan SIA (Langkah 5):&lt;/b&gt;&#xa;&#xa;1. KHS bukan artifact karena merupakan dokumen keluaran hasil baca data Mahasiswa dan Nilai Mata Kuliah.&#xa;&#xa;2. Kalender Akademik tetap menjadi keputusan terbuka dan tidak digambar sebagai node maupun artifact.&#xa;&#xa;3. Nama node, artifact, dan contoh protokol merupakan keputusan desain, bukan ketentuan produk.&#xa;&#xa;4. Server Basis Data SIA dan artifact Basis Data Akademik merupakan contoh keputusan desain opsional." vertex="1">
+                    <mxGeometry height="190" width="590" x="480" y="790" as="geometry"/>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-1" parent="1" style="verticalAlign=top;align=center;shape=cube;size=14;direction=south;html=1;boundedLbl=1;fillColor=#EBF3FA;strokeColor=#5C7B99;fontSize=12;" value="&lt;div style=&quot;margin-top:16px;&quot;&gt;&amp;lt;&amp;lt;device&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Perangkat Pengguna&lt;/b&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="470" width="330" x="-100" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-2" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF8E7;strokeColor=#B89B5E;fontSize=11;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br style=&quot;scrollbar-color: rgba(78, 86, 102, 0.38) rgb(40, 44, 52);&quot;&gt;Antarmuka Hasil Studi" vertex="1">
+                    <mxGeometry height="60" width="180" x="-15" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-3" parent="1" style="html=1;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#5E8C6A;fontSize=11;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Antarmuka Hasil Studi&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="60" width="200" x="-25" y="355" as="geometry"/>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-4" parent="FLpoJeHhQDxp9RnRYqLX-3" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#FFFFFF;strokeColor=#5E8C6A;" value="" vertex="1">
+                    <mxGeometry height="18" relative="1" width="18" x="1" as="geometry">
+                        <mxPoint x="-24" y="6" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-5" edge="1" parent="1" style="endArrow=open;endSize=8;dashed=1;html=1;fontSize=10;verticalAlign=bottom;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-15" y="250" as="sourcePoint"/>
+                        <mxPoint x="-85" y="250" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-6" edge="1" parent="1" source="FLpoJeHhQDxp9RnRYqLX-2" style="endArrow=open;endSize=8;dashed=1;html=1;fontSize=10;align=left;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;" target="FLpoJeHhQDxp9RnRYqLX-3" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="8" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-7" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=11;" value="Artifact antarmuka ditempatkan pada perangkat Hasil Studi&amp;nbsp;&lt;span style=&quot;text-align: center;&quot;&gt;untuk menampilkan layanan hasil studi kepada mahasiswa dan dosen.&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="65" width="275" x="-75" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-8" parent="1" style="verticalAlign=top;align=center;shape=cube;size=14;direction=south;html=1;boundedLbl=1;fillColor=#EBF3FA;strokeColor=#5C7B99;fontSize=12;" value="&lt;div style=&quot;margin-top:16px;&quot;&gt;&lt;b&gt;Server Aplikasi&lt;/b&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="620" width="430" x="350" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-9" parent="1" style="verticalAlign=top;align=center;spacingTop=6;html=1;dashed=1;fillColor=#F7FAFC;strokeColor=#7A94AD;fontSize=11;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Lingkungan Eksekusi Aplikasi Akademik&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="520" width="350" x="385" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-10" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF8E7;strokeColor=#B89B5E;fontSize=11;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Layanan Mahasiswa&lt;div&gt;Artifact layanan pengelolaan data mahasiswa.&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="205" x="470" y="255" as="geometry"/>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-11" parent="1" style="html=1;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#5E8C6A;fontSize=11;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Pengelola Mahasiswa&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 700;&quot;&gt;Class: Mahasiswa&lt;/span&gt;&lt;br style=&quot;scrollbar-color: rgba(78, 86, 102, 0.38) rgb(40, 44, 52); font-weight: 700;&quot;&gt;&lt;span style=&quot;font-weight: 700;&quot;&gt;Package: Akademik&lt;/span&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="90" width="225" x="460" y="375" as="geometry"/>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-12" parent="FLpoJeHhQDxp9RnRYqLX-11" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#FFFFFF;strokeColor=#5E8C6A;" value="" vertex="1">
+                    <mxGeometry height="18" relative="1" width="18" x="1" as="geometry">
+                        <mxPoint x="-24" y="6" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-13" edge="1" parent="1" style="endArrow=open;endSize=8;dashed=1;html=1;fontSize=10;verticalAlign=bottom;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="470" y="285" as="sourcePoint"/>
+                        <mxPoint x="400" y="285" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-14" edge="1" parent="1" source="FLpoJeHhQDxp9RnRYqLX-10" style="endArrow=open;endSize=8;dashed=1;html=1;fontSize=10;align=left;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;" target="FLpoJeHhQDxp9RnRYqLX-11" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="8" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-15" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF8E7;strokeColor=#B89B5E;fontSize=11;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Layanan Nilai Mata Kuliah&lt;div&gt;&lt;br&gt;&lt;div&gt;Artifact layanan pengelolaan dan publikasi nilai mata kuliah.&lt;/div&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="80" width="205" x="470" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-16" parent="1" style="html=1;whiteSpace=wrap;fillColor=#E6F4EA;strokeColor=#5E8C6A;fontSize=11;" value="&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Pengelola Nilai Mata Kuliah&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-weight: 700;&quot;&gt;Class: Nilai Mata Kuliah&lt;/span&gt;&lt;br style=&quot;scrollbar-color: rgba(78, 86, 102, 0.38) rgb(40, 44, 52); font-weight: 700;&quot;&gt;&lt;span style=&quot;font-weight: 700;&quot;&gt;Package: Akademik&lt;/span&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="105" width="225" x="460" y="585" as="geometry"/>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-17" parent="FLpoJeHhQDxp9RnRYqLX-16" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#FFFFFF;strokeColor=#5E8C6A;" value="" vertex="1">
+                    <mxGeometry height="18" relative="1" width="18" x="1" as="geometry">
+                        <mxPoint x="-24" y="6" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-18" edge="1" parent="1" style="endArrow=open;endSize=8;dashed=1;html=1;fontSize=10;verticalAlign=bottom;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="470" y="495" as="sourcePoint"/>
+                        <mxPoint x="400" y="495" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-19" edge="1" parent="1" source="FLpoJeHhQDxp9RnRYqLX-15" style="endArrow=open;endSize=8;dashed=1;html=1;fontSize=10;align=left;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;" target="FLpoJeHhQDxp9RnRYqLX-16" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="8" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-20" parent="1" style="verticalAlign=top;align=center;shape=cube;size=14;direction=south;html=1;boundedLbl=1;fillColor=#EBF3FA;strokeColor=#5C7B99;fontSize=12;" value="&lt;div style=&quot;margin-top:16px;&quot;&gt;&lt;b&gt;Server Basis Data&lt;/b&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="470" width="330" x="900" y="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-21" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF8E7;strokeColor=#B89B5E;fontSize=11;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;Basis Data Akademik&lt;br&gt;&lt;i&gt;(contoh keputusan desain)&lt;/i&gt;" vertex="1">
+                    <mxGeometry height="65" width="195" x="995" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-22" edge="1" parent="1" style="endArrow=open;endSize=8;dashed=1;html=1;fontSize=10;verticalAlign=bottom;" value="&amp;lt;&amp;lt;deploy&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="995" y="252" as="sourcePoint"/>
+                        <mxPoint x="915" y="252" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-23" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=11;" value="Node dan artifact basis data merupakan contoh keputusan desain. Dokumen tugas tidak menetapkan penyimpanan persisten, sehingga artifact ini tidak wajib dimodelkan sebagai ketentuan implementasi." vertex="1">
+                    <mxGeometry height="90" width="275" x="925" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-24" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=1.5;fontSize=11;verticalAlign=bottom;" value="jalur komunikasi">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="230" y="335" as="sourcePoint"/>
+                        <mxPoint x="350" y="335" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-25" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=1.5;fontSize=11;verticalAlign=bottom;" value="jalur komunikasi">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="780" y="335" as="sourcePoint"/>
+                        <mxPoint x="900" y="335" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="FLpoJeHhQDxp9RnRYqLX-26" edge="1" parent="1" source="FLpoJeHhQDxp9RnRYqLX-11" style="endArrow=open;endSize=8;dashed=1;html=1;fontSize=10;align=left;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="FLpoJeHhQDxp9RnRYqLX-15" value="&amp;lt;&amp;lt;manifest&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="8" as="offset"/>
+                        <mxPoint x="580" y="470" as="sourcePoint"/>
+                        <mxPoint x="580" y="530" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="CBGwky-rrqKpbIY_nB0s" name="Page-2">
+        <mxGraphModel dx="1575" dy="730" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="judul" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#172B3A;" value="P09 Component Diagram SIA (Sistem Informasi Akademik)" vertex="1">
+                    <mxGeometry height="40" width="1100" x="45" y="15" as="geometry"/>
+                </mxCell>
+                <mxCell id="antarmuka" parent="1" style="shape=component;align=left;verticalAlign=top;html=1;whiteSpace=wrap;fillColor=#DCE8FC;strokeColor=#7895B5;strokeWidth=1.5;fontColor=#263746;spacing=8;" value="&lt;div style=&quot;text-align:center;font-size:15px;font-weight:bold;padding:8px&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br/&gt;Antarmuka Hasil Studi&lt;/div&gt;&lt;hr/&gt;&lt;div style=&quot;padding:8px;font-size:13px&quot;&gt;Sumber: Objek Antarmuka&lt;br/&gt;&lt;b&gt;:Sistem Hasil Studi&lt;/b&gt; (Pertemuan 7)&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Membutuhkan:&lt;/b&gt;&lt;br/&gt;Layanan Akademik&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="195" width="300" x="50" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="pengelola" parent="1" style="shape=component;align=left;verticalAlign=top;html=1;whiteSpace=wrap;fillColor=#DCE8FC;strokeColor=#7895B5;strokeWidth=1.5;fontColor=#263746;spacing=8;" value="&lt;div style=&quot;text-align:center;font-size:15px;font-weight:bold;padding:8px&quot;&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;br/&gt;Pengelola Akademik&lt;/div&gt;&lt;hr/&gt;&lt;div style=&quot;padding:8px;font-size:13px&quot;&gt;Isi Class (Pertemuan 8):&lt;br/&gt;- &lt;b&gt;Mahasiswa&lt;/b&gt;&lt;br/&gt;- &lt;b&gt;Nilai Mata Kuliah&lt;/b&gt;&lt;br/&gt;Package: Akademik&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Menyediakan:&lt;/b&gt;&lt;br/&gt;Layanan Akademik&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="205" width="300" x="750" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="layanan" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontSize=13;fontColor=#222222;" value="&lt;b&gt;Layanan Akademik&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;+ inputNilai(nilai: int): void&lt;br/&gt;+ publikasikan(): void&lt;br/&gt;+ tambah(): void&lt;br/&gt;+ ubah(): void&lt;br/&gt;+ hapus(): void" vertex="1">
+                    <mxGeometry height="130" width="250" x="380" y="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="interface_line" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#222222;strokeWidth=1.5;startArrow=none;endArrow=none;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="200" y="195"/>
+                            <mxPoint x="900" y="195"/>
+                        </Array>
+                        <mxPoint x="200" y="195" as="sourcePoint"/>
+                        <mxPoint x="900" y="195" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="dependency" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;dashPattern=4 4;strokeColor=#333333;strokeWidth=1.5;endArrow=open;endFill=0;fontSize=12;fontStyle=1;labelBackgroundColor=#FFFFFF;" value="&amp;lt;&amp;lt;dependency&amp;gt;&amp;gt;">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="200" y="390"/>
+                            <mxPoint x="900" y="390"/>
+                        </Array>
+                        <mxPoint x="200" y="295" as="sourcePoint"/>
+                        <mxPoint x="900" y="295" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="alasan" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#888888;align=left;verticalAlign=top;spacing=12;fontSize=12;fontColor=#333333;" value="&lt;b&gt;Alasan Arah Dependency &amp;amp; Pengelompokan (Langkah 1 &amp;amp; 4):&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;• &lt;b&gt;Arah Dependency:&lt;/b&gt; Komponen &lt;i&gt;Antarmuka Hasil Studi&lt;/i&gt; (pemakai) bergantung pada &lt;b&gt;Pengelola Akademik&lt;/b&gt; (penyedia) karena antarmuka membutuhkan layanan pemrosesan data mahasiswa dan nilai mata kuliah untuk ditampilkan kepada pengguna.&lt;br/&gt;&lt;br/&gt;• &lt;b&gt;Pengelompokan:&lt;/b&gt; Class &lt;i&gt;Mahasiswa&lt;/i&gt; dan &lt;i&gt;Nilai Mata Kuliah&lt;/i&gt; digabung dalam satu komponen pengelola karena keduanya berada dalam satu domain package &lt;b&gt;Akademik&lt;/b&gt; dan saling berelasi langsung (1 mahasiswa memiliki 0..* nilai)." vertex="1">
+                    <mxGeometry height="210" width="530" x="50" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="validasi" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#F7F7F7;strokeColor=#888888;align=left;verticalAlign=top;spacing=12;fontSize=12;fontColor=#333333;" value="&lt;b&gt;Catatan Validasi Cakupan SIA (Langkah 5):&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;1. &lt;b&gt;KHS bukan komponen:&lt;/b&gt; KHS (Kartu Hasil Studi) tidak digambar sebagai komponen maupun class karena KHS merupakan dokumen keluaran hasil baca dari data &lt;i&gt;Mahasiswa&lt;/i&gt; dan &lt;i&gt;Nilai Mata Kuliah&lt;/i&gt;.&lt;br/&gt;&lt;br/&gt;2. &lt;b&gt;Kalender Akademik:&lt;/b&gt; Tetap ditandai sebagai keputusan terbuka (sesuai ketetapan Pertemuan 7 dan Pertemuan 8) sehingga belum dimodelkan sebagai komponen tersendiri." vertex="1">
+                    <mxGeometry height="210" width="440" x="610" y="440" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
